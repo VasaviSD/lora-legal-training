@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Checkpoints and models
+checkpoints/
+checkpoints_*/
+models_gguf/
+adapters/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Data (keep structure but ignore large files)
+data/*.jsonl
+!data/.gitkeep
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+nohup.out
+runs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unsloth cache
+unsloth_compiled_cache/
+
