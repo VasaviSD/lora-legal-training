@@ -1,0 +1,2069 @@
+prompt,prediction,answer,latency
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Eduardo and Francesca agree that Francesca will photograph Eduardo riding his bike for $20. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.4760124683380127
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Katie signs a purchase order form to buy two chairs for $500 total from Larry's furniture store. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.23637080192565918
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Marcia agrees to sell her house to Nancy for $100,000. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21405482292175293
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Olga paints Patricia's house for $1,000. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22679710388183594
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Regina orders a new security system for her house from Tommy for $500. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.0602474212646484
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Liam and Olivia sign a contract for Liam to walk Olivia's dog every day for one month for $10 per day. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22181010246276855
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Noah pays Emma $20 for a new collar for his dog. Is this contract governed by the UCC or the common law?
+Governed by:",common,ucc,0.292111873626709
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Charlotte rents a rom in Oliver's house for $1,000 per month. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22681808471679688
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Elijah remodels Amelia's kitchen for $5,000. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21356606483459473
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Isabella spends $200,000 for a 1,000 acre plot of land sold by Benjamin. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.37616825103759766
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Lucas agrees to do Mia's taxes for $900. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21538472175598145
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Evelyn buys a lawnmower from Henry to mow her lawn in front of her house. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.8872218132019043
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Theodore hires Harper to work as a software engineer for a salary of $150,000 a year. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2285749912261963
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Luna takes a job as an associate at Jack's law firm. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21527433395385742
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Levi sells his used car to Camila. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22323203086853027
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gianna gives Alexander $10 for his wrench. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22114896774291992
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Jackson and Elizabeth enter into a procurement contract under whih Jackson will supply Elizabeth with 100 pounds of strawberries every week for a year. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.900043249130249
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Eleanor fixes Mateo's fridge for $200. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.292830228805542
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Daniel performs consulting work for $20,000 for Ella's company, which manufactures smartphone components. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.23021483421325684
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Abigail purchases a watch from Michael. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9948062896728516
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Sofia rents a boat from Mason. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.0367956161499023
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Sebastian pays Avery $50 for a coat. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9135079383850098
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Scarlett buys a wheelbarrow from Ethan hardware store. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.0190098285675049
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Logan and Emily form a contract for a television. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.8297135829925537
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Aria pays Owen $100 to mount a television on the wall of her living room. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22644853591918945
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Samuel offers to buy Penelope's frige. Penelope accepts. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.986534833908081
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Chloe purchases twenty lightbulbs for $10 each from Jacob. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.29381775856018066
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Asher signs an agreement to pay $50 in exchange for Layla's coat. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9399044513702393
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Mila buys paint from Aiden. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.20702743530273438
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: John paints Nora's office. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21294856071472168
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Hazel signs a contract with Joseph for oranges. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.010939121246338
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Wyatt loans a drill to Madison for three months for $20 per month. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22026419639587402
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ellie hands David $20 for a package of mushrooms from David's farmers market stand. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.0220768451690674
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Leo sells Lily soil for indoor plants. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9105339050292969
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Nova buys seeds from Leo. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22460556030273438
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Julian pays Isla $250 for shoes. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.8987278938293457
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Grace and Hudson form an agreement for the sale of a microwave. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.1284997463226318
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Grayson manufactures a dining table for Violet. Is this contract governed by the UCC or the common law?
+Governed by:",contracts,ucc,0.611574649810791
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Aurora picks up skis from Matthew's sporting goods store for $300. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.1277809143066406
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ezra spends $200 on eyeglasses at Riley's shop. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9280378818511963
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Zoey contracts with Gabriel for the supply of twenty motors. Is this contract governed by the UCC or the common law?
+Governed by:",contract:,ucc,0.302093505859375
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carter buys an electric scooter from Willow. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22568297386169434
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Emilia asks Isaac if he would give her $50 for her hat. Isaac says yes. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.2236766815185547
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Jayden accepts an offer from Stella to sell her his sofa. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9811813831329346
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Zoe writes a check for $100 and gives it to Luca in exchange for a necklace. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9819252490997314
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Anthony trades Victoria a ruby for a diamond. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9670741558074951
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Hannah trades Dylan a painting for a sculpture. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9019796848297119
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Lincoln mails Addison a watch in consideration for a ring. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.8415625095367432
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Leah pawns some silverware to Thomas for $340. Is this contract governed by the UCC or the common law?
+Governed by:",ucc,ucc,0.22309660911560059
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Maverick grabs a sandwich on his way to work from Lucy's deli. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.0043938159942627
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Eliana orders a burger at Elias' diner. Is this contract governed by the UCC or the common law?
+Governed by:",common,ucc,0.22420620918273926
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Josiah picks up some screws for a project at Ivy's general store. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,1.002439260482788
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Everly gives Charles a $20 bill in exchange for dog food. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9131252765655518
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Caleb buys cat treats from Lillian. Is this contract governed by the UCC or the common law?
+Governed by:",governed,ucc,0.9322464466094971
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Paisely hires Christopher to replace the pipes in her kichen. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21941542625427246
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ezekiel takes a job at Elena's bookstore. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3906121253967285
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Naomi is a doctor and performs a physical for Miles for $400. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2279975414276123
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Jaxon getts paid $700 to replace the wiring in Maya's living room. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.28470349311828613
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Isaiah advises Natalie on her intellectual property portfolio. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21506452560424805
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Kinsely's company brings on Adrew as a board member. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2966926097869873
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Joshua develops a business strategy for Delilah's startup. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3078150749206543
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Claire's company and Nathan's company enter into a joint venture agreement. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.30575990676879883
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Nolan commissions a portrait from Audrey. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21622347831726074
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Aaliyah writes a screenplay for Adrian's movie. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21831631660461426
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Cameron completes Ruby's personal income tax return. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22515439987182617
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Brooklyn builds a porch for Santiago. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.23003768920898438
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Eli tutors Alice in Spanish for $50 per session. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22040009498596191
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Aubrey joins Aaron's private school as a science teacher. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2239236831665039
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ryan and Autumn settle an auto accident claim. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2216508388519287
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Leilani purchases a life insurance policy from Angel's firm. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3912220001220703
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Cooper and Savannah enter into a weather insurance contract. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22452569007873535
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Valentina places a bet on a football game at Waylon's casino. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.23096060752868652
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Easton cuts Kennedy's hair. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2085437774658203
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Madelyn cleans Kai's teeth. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21934938430786133
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Christian licenses a patent that he owns to Josephine. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21934294700622559
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Bella enters into a name, image, ad likeness contract with Landon. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2159132957458496
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Skylar sells a copyright that she owns to Colton. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2672617435455322
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Roman exchanges a trademark that he owns for a different trademark owned by Genesis. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.9329330921173096
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Sohpie buys a homeowner's insurance policy from Axel's company. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.23041319847106934
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Brooks books a room at Hailey's hotel. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2140963077545166
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Sadie purchases a condo from Jonathan for $700,000. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3169827461242676
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Robert pays Natalia $1.5 million for an office building. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21554946899414062
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Quinn leases an apartment managed by Jameson's property management company. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.2177891731262207
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ian and Caroline enter into a tenancy agreement for a third-story apartment. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21141529083251953
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Allison pays $2,000 for an easement across Everett's back yard. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22678899765014648
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Greyson sells a life interest in a plot to Gabriella for $200,000. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3580484390258789
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Anna rents Wesley's cottage on Airbnb. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21076011657714844
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Jeremiah enters into an HOA contract for a house in a development created by Serenity. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22224044799804688
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Nevaeh constructs a new room for Hunter's mansion. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.22232723236083984
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Leonardo adds a second floor to Cora's house. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21758580207824707
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Ariana and Jordan sign a joint tenancy agreement. Is this contract governed by the UCC or the common law?
+Governed by:",common,common law,0.21863532066345215
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Jose and Emery negotiate and sign a general partnership agreement. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.33778882026672363
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Lydia enters into a limited partnership agreement with Bennett to become a limited partner in his limited partnership. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.3076608180999756
+"The UCC (through Article 2) governs the sale of goods, which are defined as moveable tangible things (cars, apples, books, etc.), whereas the common law governs contracts for real estate and services. For the following contracts, determine if they are governed by the UCC or by common law.
+
+Contract: Alice and Bob enter into a contract for Alice to sell her bike to Bob for $50. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: ""Irina says to John, """"Hey John. I will give you ten apples for $2 per apple."""" John replies, """"That sounds good to me."""" Is this contract governed by the UCC or the common law?""
+Governed by: UCC
+
+Contract: William rents a tractor for his farm for $500 a month from Sophia. Is this contract governed by the UCC or the common law?
+Governed by: UCC
+
+Contract: Ava buys James' farm for $50,000. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Carl and Dana form an agreement for Carl to repair Dana's bike for $100. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Gary and Helga form a contract for Helga to find Gary's lost bike in exchange for $10. Is this contract governed by the UCC or the common law?
+Governed by: Common Law
+
+Contract: Silas and Jade sign an operating agreement that specifies their rights and obligations with respect to a newly created limited liability company. Is this contract governed by the UCC or the common law?
+Governed by:",governed,common law,0.31896162033081055

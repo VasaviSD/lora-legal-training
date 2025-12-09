@@ -61,3 +61,6 @@ Thumbs.db
 # Unsloth cache
 unsloth_compiled_cache/
 
+#benchmark
+legalbench/
+counselgpt/
