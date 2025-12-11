@@ -1,0 +1,1405 @@
+prompt,prediction,answer,latency
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: If the employee establishes a prima facie retaliation claim, ""the burden shifts to the employer to state a legitimate, non-retaliatory reason for its decision.""
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive?",no,yes,0.26353979110717773
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When a defendant presents an affidavit concerning a factual narrative of the events that is neither contradicted by the record nor inherently incredible and the government offers nothing more than contrary representations to contradict it, the defendant is entitled to an evidentiary hearing.
+Citation: Huff v. United States
+Supportive?",no,yes,0.24800467491149902
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [E]xclusions are always strictly construed against the insurer and in favor of the insured.
+Citation: Nationwide Mut. Ins. Co. v. Cosenza
+Supportive?",-,yes,0.18934249877929688
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Claim construction requires determining how a skilled artisan would understand a claim term ""in the context of the entire patent, including the specification.""
+Citation: Phillips v. AWH Corp.
+Supportive?",-,yes,0.2048783302307129
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To succeed on summary judgment in reliance on an affirmative defense, the moving party must establish beyond peradventure all of the essential elements of the ""defense to warrant judgment in [its] favor.""
+Citation: Smith v. Ochsner Health Sys.
+Supportive?",no,yes,0.18755817413330078
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Once the case proceeds to trial, the full record developed in court supersedes the record existing at the time of the summary-judgment motion.
+Citation: Ortiz v. Jordan
+Supportive?",no,yes,0.17915749549865723
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: With respect to the requirements of organizational standing, ""the second and third conditions are unquestionably satisfied here"" because ""protecting the environment is a core purpose of [Southwest Advocates] and the relief it seeks does not require the participation of individual members.""
+Citation: Utah Physicians for a Healthy Env't v. Diesel Power Gear, LLC
+Supportive?",no,yes,0.19169116020202637
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To be ""equivalent to a demotion,"" the action need not ""result in a decrease in pay, title, or grade; it can be a demotion if the new position proves objectively worse—such as being less prestigious or less interesting or providing less room for advancement.""
+Citation: Alvarado v. Tex. Rangers
+Supportive?",no,yes,0.19178414344787598
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court has recently stated that ""one of multiple cases consolidated under [Rule 42(a)(2)] retains its independent character, at least to the extent it is appealable and finally resolved, regardless of any ongoing proceedings in the other cases.""
+Citation: Hall v. Hall
+Supportive?",no,yes,0.21058154106140137
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Physical damage to property therefore typically means ""‘a distinct, demonstrable, and physical alteration' of its structure.""
+Citation: Port Authority of New York and New Jersey v. Affiliated FM Insurance Company
+Supportive?",no,yes,0.1857137680053711
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In reviewing a motion for summary judgment, we apply the same standard as the District Court, ""[d]rawing all reasonable inferences in favor of the party against whom judgment is sought"" and affirming the grant of the motion ""only when no 27 issues of material fact exist and the party for whom judgment is entered is entitled to judgment as a matter of law.""
+Citation: Prusky v. Reliastar Life Ins. Co.
+Supportive?",no,yes,0.2033214569091797
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: District courts must hold an evidentiary hearing on motions under § 2255 ""unless the record conclusively shows that the petitioner is entitled to no relief.""
+Citation: Martin v. United States
+Supportive?",no,yes,0.18516182899475098
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The difference between an abstract question and a ‘controversy' contemplated by the [DJA] is necessarily one of degree, and it would be difficult, if it would be possible, to fashion a precise test for determining in every case whether there is such a controversy.
+Citation: Md. Cas. Co. v. Pac. Coal & Oil Co.,
+Supportive?",no,yes,0.20285749435424805
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A ""patent is invalid for indefiniteness if its claims, read in light of the specification delineating the patent, and the prosecution history, fail to inform, with reasonable cer- tainty, those skilled in the art about the scope of the inven- tion.""
+Citation: Nautilus, Inc. v. Biosig Instruments, Inc.
+Supportive?",no,yes,0.19591164588928223
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A court also should consider the patent's prosecution history, and may rely on dictionary definitions, ""so long as the dictionary definition does not contradict any definition found in or ascertained by a reading of the patent documents.""
+Citation: Phillips v. AWH Corp.
+Supportive?",no,yes,0.19089293479919434
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: If she has direct evidence of discrimination, the court does not wade into the McDonnell Douglas test,4 but instead the burden shifts to Performance to ""prove by a preponderance of the evidence that the same decision would have been made regardless of the discriminatory animus.""
+Citation: Jones v. Robinson Prop. Grp., L.P.
+Supportive?",no,yes,0.19870424270629883
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In so doing, ""we draw all facts – which we assume to be true unless contradicted by more specific allegations or documentary evidence – from the complaint and from the exhibits attached thereto,"" and ""we construe all reasonable inferences . . . in [the non-movant's] favor.""
+Citation: Amidax Trading Grp. v. S.W.I.F.T. 10 SCRL
+Supportive?",no,yes,0.20892119407653809
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: ‘Under this chapter' refers to duties the CRA imposes on various actors, whether those duties take the form of determinations, findings, actions, or omissions.
+Citation: Kan. Nat. Res. Coal. v. U.S. Dep't of Interior
+Supportive?",no,yes,0.1933455467224121
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In nearly all situations, ""a case arises under federal law when federal law creates the cause of action asserted.""
+Citation: Gunn v. Minton,
+Supportive?",-,yes,0.18664169311523438
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Proof of scienter requires ""a showing of either conscious intent to defraud or 'a high degree of recklessness.'""
+Citation: SEC v. Ficken
+Supportive?",no,yes,0.17735052108764648
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As we have explained, ""[w]ithout a constitutional violation by the individual officers, there can be no § 1983 or Monell . . . municipal liability.""
+Citation: Sanders v. City of Minneapolis
+Supportive?",-,yes,0.18718647956848145
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [O]nce an interest has been identified as a ‘judicially cognizable interest' in one case, it is such an interest in other cases as well (although there may be other grounds for granting standing in one case but not the other).
+Citation: In re Special Grand Jury 89–02
+Supportive?",no,yes,0.1940152645111084
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When a statute is divisible, we employ the ""modified categorical approach"" and look to a ""limited class of documents"" to determine the offense underlying a defendant's prior conviction
+Citation: Mathis v. United States
+Supportive?",no,yes,0.1967179775238037
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: This Circuit recognizes that when evaluating an application of the plain view doctrine, an officer's testimony can be ""sufficient to establish that the [incriminating evidence] was visible from outside the car.""
+Citation: United States v. Galaviz
+Supportive?",-,yes,0.1888589859008789
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: One element of the case-or-controversy requirement is that [plaintiffs], based on their complaint, must establish that they have standing to sue.
+Citation: Raines v. Byrd
+Supportive?",no,yes,0.19232535362243652
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A genuine dispute over that fact exists if ""the evidence is such that a reasonable jury could return a verdict for the nonmoving party.""
+Citation: McCarty v. Hillstone Rest. Grp., Inc.
+Supportive?",no,yes,0.1960139274597168
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As the EEOC as amicus helpfully points out, stating one's belief that discrimination has occurred ""virtually always"" constitutes opposition, except in ""eccentric cases.""
+Citation: Crawford v. Metropolitan Government of Nashville & Davidson County
+Supportive?",no,yes,0.19150257110595703
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Under both Pennsylvania and New Jersey law, our role in interpreting an insurance policy is to ""ascertain the intent of the parties as manifested by the language of the written instrument.""
+Citation: Am. Auto. Ins. Co. v. Murray
+Supportive?",-,yes,0.1860194206237793
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A reasonable jury could have concluded that the Viking Statements ""expresse[d] certainty about . . . thing[s],"" and thus were actionable statements of fact, for a number of reasons.
+Citation: Omnicare, Inc. v. Laborers Dist. Council Constr. Indus. Pension Fund
+Supportive?",no,yes,0.19579458236694336
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: We review de novo whether an offense is a ""crime of violence"" within the meaning of the Guidelines
+Citation: United States v. Harris
+Supportive?",-,yes,0.18741965293884277
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Requiring that evidence be ‘immediate' and ‘apparent' constrains the expansion of the limited search authorized by the warrant into a generalized search, and it prevents officers from having an opportunity to create a reason to expand the search.
+Citation: United States v. McLevain
+Supportive?",-,yes,0.189774751663208
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court and this court have repeatedly ""held that environmental plaintiffs adequately allege injury in fact when they aver that they use the affected area and are persons for whom the aesthetic and recreational values of the area will be lessened by the challenged activity.""
+Citation: Friends of the Earth, Inc. v. Laidlaw Env't Servs. (TOC), Inc.
+Supportive?",-,yes,0.2025136947631836
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Hartman v. Moore
+Supportive?",no,yes,0.1910400390625
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court has ""explained that the phrase ‘case of actual controversy' in the [DJA] refers to the [same] type of ‘Cases' and ‘Controversies' that are justiciable under Article III.""
+Citation: MedImmune, Inc. v. Genentech, Inc.
+Supportive?",-,yes,0.19478273391723633
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: It does not matter that ""the environmental and health injuries claimed by [Ms. Dengel] are not directly related to the constitutional attack on the [CRA].""
+Citation: Duke Power Co. v. Carolina Env't Study Grp., Inc
+Supportive?",no,yes,0.1977090835571289
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To prove materiality, the SEC must show that there exists a ""substantial likelihood"" that the fact ""would have been viewed by the reasonable investor as having significantly altered the 'total mix' of information made available.""
+Citation: Basic Inc. v. Levinson,
+Supportive?",-,yes,0.19122719764709473
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: This Court has sometimes dismissed suits brought under Section 1983 ""because the federal claims were insubstantial and were pretextual state law claims.""
+Citation: Lovern v. Edwards
+Supportive?",no,yes,0.18635034561157227
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As discussed earlier, Wallace was effectively demoted when she was prevented from working at elevation, and ""a demotion"" is considered a tangible employment action.
+Citation: Lauderdale v. Tex. Dep't of Criminal Justice
+Supportive?",no,yes,0.19350337982177734
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [O]bjects falling in the plain view of an officer who has a right to be in the position to have that view are subject to seizure and may be introduced in evidence.
+Citation: Harris v. United States
+Supportive?",-,yes,0.22028493881225586
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When applying the practical-likelihood standard in insurance coverage disputes, we must account for the fact that ""an insurer's duty to defend is . . . distinct from [its] duty to indemnify,""
+Citation: Euchner-USA, Inc. v. Hartford Cas. Ins. Co.
+Supportive?",-,yes,0.19262027740478516
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Lemelson is not helped by his reference to our statement that it is ""not a material omission to fail to point out information of which the market is already aware.""
+Citation: Thant v. Karyopharm Therapeutics Inc.
+Supportive?",no,yes,0.19491839408874512
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Only when a claim asserted under federal law is ""so insubstantial, implausible, foreclosed by prior decisions of [the Supreme Court], or otherwise completely devoid of merit as not to involve a federal controversy"" should the complaint be dismissed for lack of jurisdiction
+Citation: Oneida Indian Nation v. Oneida Cnty
+Supportive?",no,yes,0.2098255157470703
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: We review claim construction based on intrinsic evidence de novo and review any findings of fact regarding ex- trinsic evidence for clear error.
+Citation: SpeedTrack, Inc. v. Amazon.com, Inc.
+Supportive?",-,yes,0.19155001640319824
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Language is ambiguous ""if it is reasonably susceptible of different constructions and capable of being understood in more than one sense.""
+Citation: Hutchison v. Sunbeam Coal Corp.,
+Supportive?",-,yes,0.20037603378295898
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: At the same time, ""it is well settled that the failure to state a proper cause of action calls for a judgment on the merits and not for a dismissal for want of jurisdiction.""
+Citation: Bell v. Hood
+Supportive?",-,yes,0.2077333927154541
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Third, Ms. Dengel has satisfactorily alleged that her injuries would ""likely be redressed by a favorable decision.""
+Citation: Clinton v. City of New York,
+Supportive?",no,yes,0.20686626434326172
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Rather, courts should focus on the practical likelihood that the [relevant] contingencies will occur.""
+Citation: Emps. Ins. of Wausau v. Fox Ent. Grp., Inc
+Supportive?",no,yes,0.195143461227417
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In reviewing the record, we ""construe facts in the light most favorable to the jury verdict, draw any inferences in favor of the non-movant, and abstain from evaluating the credibility of the witnesses or the weight of the evidence.""
+Citation: Suero-Algarín v. CMT Hosp. Hima San Pablo Caguas
+Supportive?",no,yes,0.2128434181213379
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Abuse of discretion occurs ""when a material factor deserving significant weight is ignored, when an improper factor is relied upon, or when all proper and no improper factors are assessed, but the [district] court makes a serious mistake in weighing them.""
+Citation: SEC v. Sargent
+Supportive?",no,yes,0.20502495765686035
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In other words, the DJA ""creates a means by which rights and obligations may be adjudicated in cases involving an actual controversy that has not reached the stage at which either party may seek a coercive remedy.""
+Citation: United States v. Doherty
+Supportive?",no,yes,0.20520377159118652
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Whether policy language is ambiguous ""is not a question to be resolved in a vacuum.""
+Citation: Madison Constr. Co. v. Harleysville Mut. Ins. Co.
+Supportive?",-,yes,0.19936156272888184
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Whether a search was reasonable under the Fourth Amendment is a question of law which is reviewed de novo.
+Citation: United States v. Pearce
+Supportive?",-,yes,0.18105196952819824
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Even so, Laney ""cannot use [a] strong[er] retaliation claim to bootstrap his weak one.""
+Citation: Bharadwaj v. Mid Dakota Clinic
+Supportive?",no,yes,0.18663382530212402
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Summary judgment was appropriate if the evidence, viewed in the light most favorable to [Laney], shows no genuine issue of material fact exists and the defendants were entitled to judgment as a matter of law.
+Citation: McManemy v. Tierney
+Supportive?",no,yes,0.19945096969604492
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [O]bjects falling in the plain view of an officer who has a right to be in the position to have that view are subject to seizure and may be introduced in evidence.
+Citation: Martin v. United States
+Supportive?",-,no,0.18847203254699707
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When a statute is divisible, we employ the ""modified categorical approach"" and look to a ""limited class of documents"" to determine the offense underlying a defendant's prior conviction
+Citation: SEC v. Sargent
+Supportive?",no,no,0.19752788543701172
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Proof of scienter requires ""a showing of either conscious intent to defraud or 'a high degree of recklessness.'""
+Citation: Huff v. United States
+Supportive?",-,no,0.19890332221984863
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: This Circuit recognizes that when evaluating an application of the plain view doctrine, an officer's testimony can be ""sufficient to establish that the [incriminating evidence] was visible from outside the car.""
+Citation: Gunn v. Minton,
+Supportive?",-,no,0.18953275680541992
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Claim construction requires determining how a skilled artisan would understand a claim term ""in the context of the entire patent, including the specification.""
+Citation: MedImmune, Inc. v. Genentech, Inc.
+Supportive?",no,no,0.2067253589630127
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Requiring that evidence be ‘immediate' and ‘apparent' constrains the expansion of the limited search authorized by the warrant into a generalized search, and it prevents officers from having an opportunity to create a reason to expand the search.
+Citation: Amidax Trading Grp. v. S.W.I.F.T. 10 SCRL
+Supportive?",no,no,0.1991584300994873
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [O]nce an interest has been identified as a ‘judicially cognizable interest' in one case, it is such an interest in other cases as well (although there may be other grounds for granting standing in one case but not the other).
+Citation: Harris v. United States
+Supportive?",-,no,0.20294761657714844
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: We review de novo whether an offense is a ""crime of violence"" within the meaning of the Guidelines
+Citation: Gunn v. Minton,
+Supportive?",-,no,0.18110156059265137
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Whether a search was reasonable under the Fourth Amendment is a question of law which is reviewed de novo.
+Citation: Omnicare, Inc. v. Laborers Dist. Council Constr. Indus. Pension Fund
+Supportive?",no,no,0.18430733680725098
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To be ""equivalent to a demotion,"" the action need not ""result in a decrease in pay, title, or grade; it can be a demotion if the new position proves objectively worse—such as being less prestigious or less interesting or providing less room for advancement.""
+Citation: Emps. Ins. of Wausau v. Fox Ent. Grp., Inc
+Supportive?",no,no,0.20400261878967285
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As we have explained, ""[w]ithout a constitutional violation by the individual officers, there can be no § 1983 or Monell . . . municipal liability.""
+Citation: Jones v. Robinson Prop. Grp., L.P.
+Supportive?",-,no,0.1861422061920166
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A genuine dispute over that fact exists if ""the evidence is such that a reasonable jury could return a verdict for the nonmoving party.""
+Citation: Lovern v. Edwards
+Supportive?",-,no,0.189100980758667
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Physical damage to property therefore typically means ""‘a distinct, demonstrable, and physical alteration' of its structure.""
+Citation: Nationwide Mut. Ins. Co. v. Cosenza
+Supportive?",no,no,0.19638395309448242
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In reviewing a motion for summary judgment, we apply the same standard as the District Court, ""[d]rawing all reasonable inferences in favor of the party against whom judgment is sought"" and affirming the grant of the motion ""only when no 27 issues of material fact exist and the party for whom judgment is entered is entitled to judgment as a matter of law.""
+Citation: United States v. Doherty
+Supportive?",no,no,0.20411252975463867
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court has ""explained that the phrase ‘case of actual controversy' in the [DJA] refers to the [same] type of ‘Cases' and ‘Controversies' that are justiciable under Article III.""
+Citation: SEC v. Ficken
+Supportive?",no,no,0.1944408416748047
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Once the case proceeds to trial, the full record developed in court supersedes the record existing at the time of the summary-judgment motion.
+Citation: Phillips v. AWH Corp.
+Supportive?",no,no,0.19686651229858398
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To succeed on summary judgment in reliance on an affirmative defense, the moving party must establish beyond peradventure all of the essential elements of the ""defense to warrant judgment in [its] favor.""
+Citation: Martin v. United States
+Supportive?",-,no,0.19211673736572266
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Under both Pennsylvania and New Jersey law, our role in interpreting an insurance policy is to ""ascertain the intent of the parties as manifested by the language of the written instrument.""
+Citation: Nautilus, Inc. v. Biosig Instruments, Inc.
+Supportive?",no,no,0.1871795654296875
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: United States v. Doherty
+Supportive?",no,no,0.20616960525512695
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: With respect to the requirements of organizational standing, ""the second and third conditions are unquestionably satisfied here"" because ""protecting the environment is a core purpose of [Southwest Advocates] and the relief it seeks does not require the participation of individual members.""
+Citation: United States v. Doherty
+Supportive?",no,no,0.19676852226257324
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In other words, the DJA ""creates a means by which rights and obligations may be adjudicated in cases involving an actual controversy that has not reached the stage at which either party may seek a coercive remedy.""
+Citation: In re Special Grand Jury 89–02
+Supportive?",-,no,0.19466423988342285
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Third, Ms. Dengel has satisfactorily alleged that her injuries would ""likely be redressed by a favorable decision.""
+Citation: Nationwide Mut. Ins. Co. v. Cosenza
+Supportive?",no,no,0.1977708339691162
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court and this court have repeatedly ""held that environmental plaintiffs adequately allege injury in fact when they aver that they use the affected area and are persons for whom the aesthetic and recreational values of the area will be lessened by the challenged activity.""
+Citation: United States v. Pearce
+Supportive?",-,no,0.2131330966949463
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As the EEOC as amicus helpfully points out, stating one's belief that discrimination has occurred ""virtually always"" constitutes opposition, except in ""eccentric cases.""
+Citation: In re Special Grand Jury 89–02
+Supportive?",no,no,0.1853489875793457
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: This Court has sometimes dismissed suits brought under Section 1983 ""because the federal claims were insubstantial and were pretextual state law claims.""
+Citation: Raines v. Byrd
+Supportive?",no,no,0.19406366348266602
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: ‘Under this chapter' refers to duties the CRA imposes on various actors, whether those duties take the form of determinations, findings, actions, or omissions.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive?",no,no,0.19487380981445312
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When applying the practical-likelihood standard in insurance coverage disputes, we must account for the fact that ""an insurer's duty to defend is . . . distinct from [its] duty to indemnify,""
+Citation: MedImmune, Inc. v. Genentech, Inc.
+Supportive?",-,no,0.21044182777404785
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: At the same time, ""it is well settled that the failure to state a proper cause of action calls for a judgment on the merits and not for a dismissal for want of jurisdiction.""
+Citation: Phillips v. AWH Corp.
+Supportive?",-,no,0.19687271118164062
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Lemelson is not helped by his reference to our statement that it is ""not a material omission to fail to point out information of which the market is already aware.""
+Citation: SEC v. Ficken
+Supportive?",no,no,0.190537691116333
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The Supreme Court has recently stated that ""one of multiple cases consolidated under [Rule 42(a)(2)] retains its independent character, at least to the extent it is appealable and finally resolved, regardless of any ongoing proceedings in the other cases.""
+Citation: Hartman v. Moore
+Supportive?",no,no,0.19089889526367188
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Whether policy language is ambiguous ""is not a question to be resolved in a vacuum.""
+Citation: Amidax Trading Grp. v. S.W.I.F.T. 10 SCRL
+Supportive?",no,no,0.19338393211364746
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: We review claim construction based on intrinsic evidence de novo and review any findings of fact regarding ex- trinsic evidence for clear error.
+Citation: Utah Physicians for a Healthy Env't v. Diesel Power Gear, LLC
+Supportive?",-,no,0.18924856185913086
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Even so, Laney ""cannot use [a] strong[er] retaliation claim to bootstrap his weak one.""
+Citation: SpeedTrack, Inc. v. Amazon.com, Inc.
+Supportive?",no,no,0.18567895889282227
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A reasonable jury could have concluded that the Viking Statements ""expresse[d] certainty about . . . thing[s],"" and thus were actionable statements of fact, for a number of reasons.
+Citation: Suero-Algarín v. CMT Hosp. Hima San Pablo Caguas
+Supportive?",-,no,0.20047473907470703
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: District courts must hold an evidentiary hearing on motions under § 2255 ""unless the record conclusively shows that the petitioner is entitled to no relief.""
+Citation: Huff v. United States
+Supportive?",no,no,0.1896071434020996
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: It does not matter that ""the environmental and health injuries claimed by [Ms. Dengel] are not directly related to the constitutional attack on the [CRA].""
+Citation: Euchner-USA, Inc. v. Hartford Cas. Ins. Co.
+Supportive?",no,no,0.19396734237670898
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: If she has direct evidence of discrimination, the court does not wade into the McDonnell Douglas test,4 but instead the burden shifts to Performance to ""prove by a preponderance of the evidence that the same decision would have been made regardless of the discriminatory animus.""
+Citation: United States v. Harris
+Supportive?",no,no,0.205399751663208
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Language is ambiguous ""if it is reasonably susceptible of different constructions and capable of being understood in more than one sense.""
+Citation: SpeedTrack, Inc. v. Amazon.com, Inc.
+Supportive?",-,no,0.19599604606628418
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: The difference between an abstract question and a ‘controversy' contemplated by the [DJA] is necessarily one of degree, and it would be difficult, if it would be possible, to fashion a precise test for determining in every case whether there is such a controversy.
+Citation: Friends of the Earth, Inc. v. Laidlaw Env't Servs. (TOC), Inc.
+Supportive?",no,no,0.20988988876342773
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: [E]xclusions are always strictly construed against the insurer and in favor of the insured.
+Citation: Prusky v. Reliastar Life Ins. Co.
+Supportive?",-,no,0.1901240348815918
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A ""patent is invalid for indefiniteness if its claims, read in light of the specification delineating the patent, and the prosecution history, fail to inform, with reasonable cer- tainty, those skilled in the art about the scope of the inven- tion.""
+Citation: Hutchison v. Sunbeam Coal Corp.,
+Supportive?",no,no,0.2130444049835205
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Rather, courts should focus on the practical likelihood that the [relevant] contingencies will occur.""
+Citation: Prusky v. Reliastar Life Ins. Co.
+Supportive?",no,no,0.19447708129882812
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In nearly all situations, ""a case arises under federal law when federal law creates the cause of action asserted.""
+Citation: Phillips v. AWH Corp.
+Supportive?",-,no,0.18451714515686035
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: One element of the case-or-controversy requirement is that [plaintiffs], based on their complaint, must establish that they have standing to sue.
+Citation: Am. Auto. Ins. Co. v. Murray
+Supportive?",no,no,0.21154475212097168
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Only when a claim asserted under federal law is ""so insubstantial, implausible, foreclosed by prior decisions of [the Supreme Court], or otherwise completely devoid of merit as not to involve a federal controversy"" should the complaint be dismissed for lack of jurisdiction
+Citation: United States v. Harris
+Supportive?",-,no,0.21218633651733398
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: A court also should consider the patent's prosecution history, and may rely on dictionary definitions, ""so long as the dictionary definition does not contradict any definition found in or ascertained by a reading of the patent documents.""
+Citation: Friends of the Earth, Inc. v. Laidlaw Env't Servs. (TOC), Inc.
+Supportive?",no,no,0.21902203559875488
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Summary judgment was appropriate if the evidence, viewed in the light most favorable to [Laney], shows no genuine issue of material fact exists and the defendants were entitled to judgment as a matter of law.
+Citation: Amidax Trading Grp. v. S.W.I.F.T. 10 SCRL
+Supportive?",no,no,0.2000875473022461
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In reviewing the record, we ""construe facts in the light most favorable to the jury verdict, draw any inferences in favor of the non-movant, and abstain from evaluating the credibility of the witnesses or the weight of the evidence.""
+Citation: United States v. Pearce
+Supportive?",-,no,0.20439696311950684
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: As discussed earlier, Wallace was effectively demoted when she was prevented from working at elevation, and ""a demotion"" is considered a tangible employment action.
+Citation: Jones v. Robinson Prop. Grp., L.P.
+Supportive?",no,no,0.2189490795135498
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: To prove materiality, the SEC must show that there exists a ""substantial likelihood"" that the fact ""would have been viewed by the reasonable investor as having significantly altered the 'total mix' of information made available.""
+Citation: Lauderdale v. Tex. Dep't of Criminal Justice
+Supportive?",no,no,0.21061372756958008
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: When a defendant presents an affidavit concerning a factual narrative of the events that is neither contradicted by the record nor inherently incredible and the government offers nothing more than contrary representations to contradict it, the defendant is entitled to an evidentiary hearing.
+Citation: Hutchison v. Sunbeam Coal Corp.,
+Supportive?",no,no,0.23069000244140625
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: If the employee establishes a prima facie retaliation claim, ""the burden shifts to the employer to state a legitimate, non-retaliatory reason for its decision.""
+Citation: Hall v. Hall
+Supportive?",no,no,0.20569658279418945
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: In so doing, ""we draw all facts – which we assume to be true unless contradicted by more specific allegations or documentary evidence – from the complaint and from the exhibits attached thereto,"" and ""we construe all reasonable inferences . . . in [the non-movant's] favor.""
+Citation: Duke Power Co. v. Carolina Env't Study Grp., Inc
+Supportive?",-,no,0.21308159828186035
+"Can the case can be used as a citation for the provided text?
+
+Text: For hostile-work-environment claims, an employee must show that: ""(1) she belongs to a protected class; (2) she was subjected to harassment; (3) the harassment was based on sex; (4) the harassment affected a term, condition, or privilege of employment; and (5) the employer knew or should have known of the harassment and failed to take remedial action.""
+Citation: Saketkoo v. Admins. of Tulane Educ. Fund
+Supportive? Yes
+
+Text: [T]he law is settled that as a general matter the First Amendment prohibits government officials from subjecting an individual to retaliatory actions . . . for speaking out.
+Citation: Feist v. La., Dep't of Justice, Off. of the Att'y Gen.
+Supportive? No
+
+Text: Abuse of discretion occurs ""when a material factor deserving significant weight is ignored, when an improper factor is relied upon, or when all proper and no improper factors are assessed, but the [district] court makes a serious mistake in weighing them.""
+Citation: Ortiz v. Jordan
+Supportive?",-,no,0.20566797256469727

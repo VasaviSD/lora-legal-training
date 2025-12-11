@@ -22,49 +22,77 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 # ----------------------------------------------------------
 #   1. CLEAN TASK LIST (VALID ONLY)
 # ----------------------------------------------------------
+# ==========================================================
+# 1. TASKS WE WILL RUN
+# ==========================================================
 VALID_TASKS = [
     "abercrombie",
     "hearsay",
-    "consumer_contracts_qa",
-    "citation_prediction_classification",
+
+    # Contract NLI (5 tasks)
     "contract_nli_confidentiality_of_agreement",
     "contract_nli_explicit_identification",
     "contract_nli_inclusion_of_verbally_conveyed_information",
     "contract_nli_limited_use",
     "contract_nli_notice_on_compelled_disclosure",
-    "contract_nli_permissible_copy",
-    "contract_nli_sharing_with_employees",
-    "contract_nli_permissible_post-agreement_possession",
-    "case_hold",
-    "scotus",
+
+    "contract_qa",
+
+    # Consumer / Privacy
+    "consumer_contracts_qa",
+    "privacy_policy_entailment",
+    "privacy_policy_qa",
+
+    # Case law reasoning
+    "citation_prediction_classification",
+
+    # Definition tasks
     "definition_extraction",
-    "rule_qa",
-    "ucc_v_common_law"
+    "definition_classification",
+
+    # Textualism
+    "textualism_tool_plain",
+    "textualism_tool_dictionaries",
+
+    # UCC vs Common Law
+    "ucc_v_common_law",
+    
+    "diversity_1",
+
+    "legal_reasoning_causality",
+    "successor_liability",
+    "insurance_policy_interpretation",
+    "overruling",
+
+    # Corporate deals (MAUD)
+    "maud_general_economic_and_financial_conditions_subject_to_disproportionate_impact_modifier",
+
+    # Supply chain
+    "supply_chain_disclosure_disclosed_verification",
+
+    # Regulatory compliance
+    "telemarketing_sales_rule",
+
+    # Supreme Court argument reasoning
+    "oral_argument_question_purpose",
 ]
 
 
+
 # ----------------------------------------------------------
-#   2. OUTPUT EXTRACTION FIX (CRITICAL)
+#   2. OUTPUT CLEANING
 # ----------------------------------------------------------
 def extract_clean_answer(text: str):
-    """
-    Extract only the final answer line from Qwen output,
-    removing examples, explanation, and prompt echoes.
-    """
-
     if not text:
         return ""
 
-    # Use last "A:" occurrence
     if "A:" in text:
         candidate = text.split("A:")[-1].strip()
     else:
         candidate = text.strip().splitlines()[-1]
 
-    # Normalize spacing / punctuation
     candidate = candidate.replace(".", "").replace(",", "").strip().lower()
 
-    # Normalize common legal labels
     mapping = {
         "yes": "yes",
         "no": "no",
@@ -78,42 +106,53 @@ def extract_clean_answer(text: str):
     if candidate in mapping:
         return mapping[candidate]
 
-    # fallback: first token
     return candidate.split()[0]
 
 
 # ----------------------------------------------------------
-#   3. COUNSELGPT API CALL
+#   3. COUNSELGPT API CALL (SAFE, NO RETRIES)
 # ----------------------------------------------------------
 def call_counselgpt(prompt: str):
+    """
+    Send request ONCE.
+    If non-200 OR missing JSON → return 'REQ_FAILED'.
+    """
     payload = {
         "prompt": prompt,
-        "max_tokens": 64,     # Lower to avoid 422 errors
+        "max_tokens": 64,
         "use_gpu": True,
         "use_cache": False,
-        "model_name": "qwen"
+        "model_name": "qwen",
     }
 
-    r = requests.post(API_URL, json=payload, timeout=60)
-    r.raise_for_status()
+    try:
+        r = requests.post(API_URL, json=payload, timeout=60)
 
-    raw = r.json()["response"]
-    return extract_clean_answer(raw)
+        if r.status_code != 200:
+            return "REQ_FAILED"
+
+        data = r.json()
+        if "response" not in data:
+            return "REQ_FAILED"
+
+        return extract_clean_answer(data["response"])
+
+    except Exception:
+        return "REQ_FAILED"
 
 
 # ----------------------------------------------------------
-#   4. IDENTIFY ANSWER COLUMN
+#   4. GET ANSWER COLUMN
 # ----------------------------------------------------------
 def extract_answer_column(df):
     for col in ["answer", "label"]:
         if col in df.columns:
             return df[col].astype(str).str.lower().tolist()
 
-    # CaseHold: uses 'correct_answer'
-    if "correct_answer" in df.columns:
+    if "correct_answer" in df.columns:  # CaseHold
         return df["correct_answer"].astype(str).str.lower().tolist()
 
-    raise ValueError(f"No answer column found in dataframe columns {df.columns}")
+    raise ValueError(f"No recognized answer column found in columns {df.columns}")
 
 
 # ----------------------------------------------------------
@@ -125,7 +164,6 @@ def run_task(task):
     dataset = datasets.load_dataset("nguha/legalbench", task, trust_remote_code=True)
     df = dataset["test"].to_pandas()
 
-    # Load prompt template
     template_path = os.path.join(LEGALBENCH_PATH, "tasks", task, "base_prompt.txt")
     with open(template_path, "r") as f:
         template = f.read()
@@ -136,11 +174,8 @@ def run_task(task):
 
     for i, prompt in enumerate(prompts):
         t0 = time.time()
-        try:
-            out = call_counselgpt(prompt)
-        except Exception as e:
-            print(f"ERROR @ sample {i}: {e}")
-            out = ""
+
+        out = call_counselgpt(prompt)
         lat = time.time() - t0
 
         predictions.append(out)
@@ -152,7 +187,6 @@ def run_task(task):
     answers = extract_answer_column(df)
     score = evaluate(task, predictions, answers)
 
-    # Save per-sample results
     pd.DataFrame({
         "prompt": prompts,
         "prediction": predictions,
@@ -170,25 +204,18 @@ def run_task(task):
 
 
 # ----------------------------------------------------------
-#   6. MAIN LOOP — WITH LIVE summary.csv UPDATES
+#   6. MAIN — safe summary updates
 # ----------------------------------------------------------
 def run_all():
     summary_path = f"{OUTPUT_DIR}/summary.csv"
-
     all_results = []
 
     for task in VALID_TASKS:
         try:
             res = run_task(task)
             all_results.append(res)
-
-            # Live update summary every task
-            pd.DataFrame(all_results).to_csv(summary_path, index=False)
-            print(f"[SUMMARY UPDATED] {summary_path}")
-
         except Exception as e:
             print(f"[TASK FAILED] {task}: {e}")
-
             all_results.append({
                 "task": task,
                 "score": None,
@@ -197,7 +224,9 @@ def run_all():
                 "num_samples": None,
                 "error": str(e)
             })
-            pd.DataFrame(all_results).to_csv(summary_path, index=False)
+
+        pd.DataFrame(all_results).to_csv(summary_path, index=False)
+        print(f"[SUMMARY UPDATED] {summary_path}")
 
     print("\n======= ALL TASKS COMPLETE =======")
     print(f"Final summary saved to: {summary_path}")
